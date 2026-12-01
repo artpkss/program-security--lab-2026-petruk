@@ -1,1 +1,4 @@
 private.pem
+__pycache__/
+*.pyc
+.env

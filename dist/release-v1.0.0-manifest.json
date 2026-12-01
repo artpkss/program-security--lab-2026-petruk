@@ -1,0 +1,9 @@
+{
+  "project": "program-security-lab",
+  "version": "v1.0.0",
+  "released_at_utc": "2026-12-01T11:21:14.303801+00:00",
+  "artifact": "program-security-v1.0.0.zip",
+  "sha256": "6d27aabadb1dd4dae0f5a2b9c8d068cb473169edcd52e5dfe898a142bf1316fb",
+  "python_min": "3.11",
+  "dependencies_file": "requirements.txt"
+}
